@@ -1,0 +1,3 @@
+picosdk
+numpy
+openpyxl
